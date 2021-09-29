@@ -10,7 +10,7 @@
 │       └── directorypost2.md
 └── site.config.js
 ```
-2
+
 - site.config.js
 ```js
 const config = {
