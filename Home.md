@@ -1,4 +1,4 @@
-# Getting Started
+## Getting Started
 
 - Add mdsvex preprocess to svelte.config.js.
 
