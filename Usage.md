@@ -139,11 +139,11 @@ Print:
 ## getPage(indexKey, slugMatchFunc? )
 
 ```ts
-  // get by indexPath
-  let page = await getPage(`/_posts/directorypost2`);
+  import { getPage, SourcePage } from '$lib/index';
 
+  let indexPage = await getPage(`/_posts/directorypost2`);
   // get by slugName
-  let normalPage = await getPage('note');
+  let slugPage = await getPage('note');
 
   // get by slugName & use match.
   let matchPage = await getPage('note', (page: SourcePage) => {
@@ -151,12 +151,35 @@ Print:
     return date.getFullYear() == 2021 && date.getMonth() + 1 == 9 && date.getDate() == 18;
   });
 
-  console.log(matchPage);
+  console.log("indexPage:", indexPage )
+  console.log("normalPage:", slugPage)
+  console.log("matchPage:", matchPage)
 ```
 
 Print:
 ```js
-{
+indexPage: {
+  frontMatter: {
+    title: 'directioryClassifierTestB',
+    summary: "directioryClassifierTestB's summary.",
+    created: '2021-09-23T00:00:00.000Z',
+    tags: [ 'tagB', 'tagC' ]
+  },
+  sourcePath: '/docs/_posts/directorypost2.md',
+  indexPath: '/_posts/directorypost2',
+  render: [Function: render]
+}
+normalPage: {
+  frontMatter: {
+    title: '0917-noe',
+    tags: [ 'tagA', 'tagC' ],
+    created: 2021-09-17T00:00:00.000Z
+  },
+  sourcePath: '/docs/_posts/2021-09-17-note.md',
+  indexPath: '/_posts/2021-09-17-note',
+  render: [Function: render]
+}
+matchPage: {
   frontMatter: { title: '0918-note', created: 2021-09-18T00:00:00.000Z },
   sourcePath: '/docs/_posts/2021-09-18-note.md',
   indexPath: '/_posts/2021-09-18-note',
