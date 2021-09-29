@@ -10,7 +10,7 @@
 │       └── directorypost2.md
 └── site.config.js
 ```
-
+2
 - site.config.js
 ```js
 const config = {
@@ -143,31 +143,25 @@ Print:
   let page = await getPage(`/_posts/directorypost2`);
 
   // get by slugName
-  let normalPage = await getPage('first-post');
+  let normalPage = await getPage('note');
 
   // get by slugName & use match.
-  let matchPage = await getPage('first-post', (page: SourcePage) => {
+  let matchPage = await getPage('note', (page: SourcePage) => {
     let date = new Date(page.frontMatter.created);
     return date.getFullYear() == 2021 && date.getMonth() + 1 == 9 && date.getDate() == 18;
   });
 
-  console.log(page);
+  console.log(matchPage);
 ```
 
 Print:
 ```js
 {
-  frontMatter: {
-    title: 'directioryClassifierTestB',
-    summary: "directioryClassifierTestB's summary.",
-    created: '2021-09-23T00:00:00.000Z',
-    tags: [ 'tagB', 'tagC' ]
-  },
-  sourcePath: '/docs/_posts/directorypost2.md',
-  indexPath: '/_posts/directorypost2',
+  frontMatter: { title: '0918-note', created: 2021-09-18T00:00:00.000Z },
+  sourcePath: '/docs/_posts/2021-09-18-note.md',
+  indexPath: '/_posts/2021-09-18-note',
   render: [Function: render]
 }
-
 ```
 ## pageMap()
 
