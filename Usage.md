@@ -69,13 +69,15 @@ Print:
       frontMatter: [Object],
       sourcePath: '/docs/_posts/2021-09-16-directorypost1.md',
       indexPath: '/_posts/directorypost1',
-      render: [Function: render]
+      render: [Function: render],
+      slugKey: 'directorypost1'
     },
     {
       frontMatter: [Object],
       sourcePath: '/docs/_posts/2021-09-18-note.md',
       indexPath: '/_posts/2021-09-18-note',
-      render: [Function: render]
+      render: [Function: render],
+      slugKey: 'note'
     },
     ...
   ]
@@ -103,7 +105,8 @@ Print:
       frontMatter: [Object],
       sourcePath: '/docs/_posts/2021-09-16-directorypost1.md',
       indexPath: '/_posts/directorypost1',
-      render: [Function: render]
+      render: [Function: render],
+      slugKey: 'directorypost1'
     },
   ],
   tagC: [
@@ -111,7 +114,8 @@ Print:
       frontMatter: [Object],
       sourcePath: '/docs/_posts/2021-09-16-directorypost1.md',
       indexPath: '/_posts/directorypost1',
-      render: [Function: render]
+      render: [Function: render],
+      slugKey: 'directorypost1'
     },
   ],
   tagB: [
@@ -119,7 +123,8 @@ Print:
       frontMatter: [Object],
       sourcePath: '/docs/_posts/directorypost2.md',
       indexPath: '/_posts/directorypost2',
-      render: [Function: render]
+      render: [Function: render],
+      slugKey: 'directorypost2'
     }
   ]
 }
@@ -156,7 +161,8 @@ indexPage: {
   },
   sourcePath: '/docs/_posts/directorypost2.md',
   indexPath: '/_posts/directorypost2',
-  render: [Function: render]
+  render: [Function: render],
+  slugKey: 'directorypost2'
 }
 normalPage: {
   frontMatter: {
@@ -166,13 +172,15 @@ normalPage: {
   },
   sourcePath: '/docs/_posts/2021-09-17-note.md',
   indexPath: '/_posts/2021-09-17-note',
-  render: [Function: render]
+  render: [Function: render],
+  slugKey: 'note'
 }
 matchPage: {
   frontMatter: { title: '0918-note', created: 2021-09-18T00:00:00.000Z },
   sourcePath: '/docs/_posts/2021-09-18-note.md',
   indexPath: '/_posts/2021-09-18-note',
-  render: [Function: render]
+  render: [Function: render],
+  slugKey: 'note'
 }
 ```
 ## pageMap()
@@ -196,7 +204,8 @@ Print:
     },
     sourcePath: '/docs/_posts/2021-09-16-directorypost1.md',
     indexPath: '/_posts/directorypost1',
-    render: [Function: render]
+    render: [Function: render],
+    slugKey: 'directorypost1'
   },
   ...
 }
@@ -218,7 +227,8 @@ console.log(_slugMap)
       frontMatter: [Object],
       sourcePath: '/docs/_posts/2021-09-16-directorypost1.md',
       indexPath: '/_posts/directorypost1',
-      render: [Function: render]
+      render: [Function: render],
+      slugKey: 'directorypost1'
     }
   ],
   note: [
@@ -226,13 +236,15 @@ console.log(_slugMap)
       frontMatter: [Object],
       sourcePath: '/docs/_posts/2021-09-17-note.md',
       indexPath: '/_posts/2021-09-17-note',
-      render: [Function: render]
+      render: [Function: render],
+      slugKey: 'note'
     },
     {
       frontMatter: [Object],
       sourcePath: '/docs/_posts/2021-09-18-note.md',
       indexPath: '/_posts/2021-09-18-note',
-      render: [Function: render]
+      render: [Function: render],
+      slugKey: 'note'
     }
   ],
   directorypost2: [
@@ -240,7 +252,8 @@ console.log(_slugMap)
       frontMatter: [Object],
       sourcePath: '/docs/_posts/directorypost2.md',
       indexPath: '/_posts/directorypost2',
-      render: [Function: render]
+      render: [Function: render],
+      slugKey: 'directorypost2'
     }
   ]
 }
