@@ -1,6 +1,3 @@
-
-## Example:
-
 - Directory Structure
 
 ```
