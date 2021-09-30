@@ -12,7 +12,7 @@ export interface ClassifierHandle<Locals = Record<string, any>, Result = Record<
     (input: {
         options: ClassifierOptions<Locals>;
         pages: Array<SourcePage> | any;
-    }): Promise<ClassifierHandleResult<Result>>;
+    }): Promise<Result>;
 }
 ```
 
@@ -47,7 +47,7 @@ export const CustomClassifierHandle : ClassifierHandle<
     _classifiedPages.push(page);
   });
 
-  return () => ({ pages: _classifiedPages });
+  return { pages: _classifiedPages };
 }
 ```
 
