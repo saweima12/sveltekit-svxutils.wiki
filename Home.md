@@ -34,7 +34,7 @@ export default config;
 
 ```
 
-- Add site.config.js to root directory
+- Add site.config.js to root directory or /src/
 
 ```js
 const config = {
