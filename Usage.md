@@ -8,7 +8,8 @@
 │       ├── 2021-09-17-note.md
 │       ├── 2021-09-18-note.md
 │       └── directorypost2.md
-└── site.config.js
+└── src 
+    └──site.config.js
 ```
 
 - site.config.js
