@@ -31,15 +31,18 @@ p {
 
 ```ts
 import { getPage } from 'sveltekit-svxutils';
+import { SourcePage, SourcePageContext } from 'sveltekit-svxutils';
 
 export const get = async () => {
-  let page = await getPage(`/_posts/directorypost2`);
+  let page : SourcePage= await getPage(`/_posts/directorypost2`);
+  let context : SourcePageContext = page.render()
+
 
   return {
     status: 200,
     body: {
       page,
-      context: page.render()
+      context
     }
   };
 };
@@ -77,7 +80,7 @@ Print:
 ```svelte
 <script context="module" lang="ts">
   import type { Load } from "@sveltejs/kit";
-  import type { SourcePage, SourcePageContext } from "$lib/index";
+  import type { SourcePage, SourcePageContext } from "sveltekit-svxutils";
   export const load : Load = async ( { fetch } ) => {
     let res = await fetch('./test.json')
     if (res.ok) {
@@ -110,4 +113,3 @@ Print:
 {@html context.style}
 
 ```
-
