@@ -1,5 +1,3 @@
-# CustomClassifer
-
 - sveltekit-svxutils/classifier
 
 package provide two interface.
