@@ -134,7 +134,7 @@ Print:
 ## getPage(indexKey, slugMatchFunc? )
 
 ```ts
-  import { getPage, SourcePage } from '$lib/index';
+  import { getPage, SourcePage } from 'sveltekit-svxutils';
 
   let indexPage = await getPage(`/_posts/directorypost2`);
   // get by slugName
